@@ -2,8 +2,9 @@
 title: "Carmen Aguilar"
 subtitle: "Evaluator in the Oven | Learning & Making Mistakes in Public"
 image: profile.jpg
-template: jolla
-links:
+about:
+  template: jolla
+  links:
     - icon: github
       text: Github
       href: https://github.com/Carmen-Aguilar-Cabello
