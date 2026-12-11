@@ -1,7 +1,6 @@
 ---
 title: "Carmen Aguilar"
 subtitle: "Evaluator in the Oven | Learning & Making Mistakes in Public"
-
 image: profile.jpg
   template: jolla
   links:
