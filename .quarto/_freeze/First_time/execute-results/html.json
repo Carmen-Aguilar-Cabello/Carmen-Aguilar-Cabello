@@ -1,0 +1,15 @@
+{
+  "hash": "70be4af6197aace9adda6a3e5395ef73",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Carmen Aguilar\"\nsubtitle: \"Evaluator in progress — learning & making mistakes in public\"\n# `profile.jpg` photo by Jan Tinneberg on https://unsplash.com\nimage: profile.jpg\nabout: # https://quarto.org/docs/websites/website-about.html\n  template: jolla\n  links:\n    - icon: github\n      text: Github\n      href: https://github.com/Carmen-Aguilar-Cabello\n    - icon: linkedin\n      text: LinkedIn\n      href: https://linkedin.com/in/carmen-aguilar-cabello\n---\n\n## Quarto\n\nQuarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

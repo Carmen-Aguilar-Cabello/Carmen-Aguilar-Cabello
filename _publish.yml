@@ -1,0 +1,4 @@
+- source: project
+  posit-connect-cloud:
+    - id: 01a266be-f0ae-f797-6562-084516b8cb0e
+      url: https://connect.posit.cloud/carmenaguilar/content/01a266be-f0ae-f797-6562-084516b8cb0e
