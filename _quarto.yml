@@ -8,7 +8,7 @@ website:
   navbar:
     right:
       - text: Home
-        href: HomePage.qmd
+        href: index.qmd
       
 format:
   html:
