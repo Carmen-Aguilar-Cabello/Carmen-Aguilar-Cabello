@@ -3,6 +3,8 @@ title: "blog post title"
 description: "blog post description (appears underneath the title in smaller text) which is included on the listing page"
 author:
   - name: Carmen Aguilar Cabello
+date: 14 Dec 2026
+image: R-Studio.png
 ---
 
 Here is where I will start writing my actual blog post content...
