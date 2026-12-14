@@ -1,10 +1,8 @@
-https://formspree.io/f/xrpkqrep
-
 ---
 title: "Contact"
 ---
 
-Feel free to reach out!
+Have a question or feedback? Feel free to reach out!
 
 ```{=html}
 <form action="https://formspree.io/f/xrpkqrep" method="POST" style="max-width: 550px;">
