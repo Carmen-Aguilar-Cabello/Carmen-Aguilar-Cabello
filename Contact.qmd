@@ -7,7 +7,7 @@ title: "Contact"
 Feel free to reach out!
 
 ```{=html}
-<form action="[https://formspree.io/f/xrpkqrep](https://formspree.io/f/xrpkqrep)" method="POST" style="max-width: 550px;">
+<form action="https://formspree.io/f/xrpkqrep" method="POST" style="max-width: 550px;">
   <div class="mb-3">
     <label for="email" class="form-label">Your email</label>
     <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" required>
