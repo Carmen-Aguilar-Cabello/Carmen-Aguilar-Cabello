@@ -1,16 +1,23 @@
 [
   {
-    "objectID": "Contact.html",
-    "href": "Contact.html",
-    "title": "Contact",
+    "objectID": "Blog/first-time/index.html",
+    "href": "Blog/first-time/index.html",
+    "title": "blog post title",
     "section": "",
-    "text": "Have a question or feedback? Feel free to reach out!\n\n  \n    Your email\n    \n  \n\n  \n    Subject\n    \n  \n\n  \n    Message\n    \n  \n\n  Send message"
+    "text": "Here is where I will start writing my actual blog post content…"
   },
   {
     "objectID": "blog.html",
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "No matching items"
+    "text": "blog post title\n\n\nblog post description (appears underneath the title in smaller text) which is included on the listing page\n\n\n\nCarmen Aguilar Cabello\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "Contact.html",
+    "href": "Contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Have a question or feedback? Feel free to reach out!\n\n  \n    Your email\n    \n  \n\n  \n    Subject\n    \n  \n\n  \n    Message\n    \n  \n\n  Send message"
   }
 ]
