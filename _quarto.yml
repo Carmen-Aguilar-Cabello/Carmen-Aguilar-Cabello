@@ -11,6 +11,7 @@ website:
         href: index.qmd
       - text: Contact
         href: Contact.qmd
+      - blog.qmd
       
 format:
   html:
