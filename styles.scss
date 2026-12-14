@@ -4,10 +4,39 @@
 // https://quarto.org/docs/output-formats/html-themes.html#sass-variables
 
 /* Colors */
-$body-bg: #FFFFFF;
-$body-color: rgb(55, 58, 60);
-$link-color: rgb(39, 128, 227);
+$body-bg: #FAF7F2;          // Warm soft cream background
+$body-color: #373A3C;       // Deep charcoal text (high readability)
+$link-color: #8C5A3C;       // Warm terracotta/brown links
+$navbar-bg: #D8C3AE;        // Light brown / warm sand top navbar
+$navbar-fg: #2C241E;        // Dark espresso text on the navbar
 
 /* Fonts */
 $font-family-sans-serif: "Source Sans Pro", -apple-system, "system-ui", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 $font-size-root: 17px;
+
+/*-- scss:rules --*/
+
+/* Ensure navbar title, links, and hover states look crisp on the light brown bar */
+.navbar {
+  border-bottom: 1px solid #C5AE96;
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+  color: #2C241E !important;
+}
+
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+  color: #7A492C !important;
+  font-weight: 600;
+}
+
+/* Match primary buttons (like your Contact form button) to the warm palette */
+.btn-primary {
+  background-color: #8C5A3C;
+  border-color: #8C5A3C;
+}
+
+.btn-primary:hover {
+  background-color: #6E452D;
+  border-color: #6E452D;
+}
