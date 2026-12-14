@@ -4,6 +4,6 @@
     "href": "Contact.html",
     "title": "Contact",
     "section": "",
-    "text": "Have a question or feedback? Feel free to reach out!\n\n\n&lt;label for=\"email\" class=\"form-label\"&gt;Your email&lt;/label&gt;\n&lt;input type=\"email\" class=\"form-control\" id=\"email\" name=\"email\" placeholder=\"you@example.com\" required&gt;\n\n\n&lt;label for=\"subject\" class=\"form-label\"&gt;Subject&lt;/label&gt;\n&lt;input type=\"text\" class=\"form-control\" id=\"subject\" name=\"_subject\" placeholder=\"Message subject\" required&gt;\n\n\n&lt;label for=\"message\" class=\"form-label\"&gt;Message&lt;/label&gt;\n&lt;textarea class=\"form-control\" id=\"message\" name=\"message\" rows=\"5\" placeholder=\"Write your message here...\" required&gt;&lt;/textarea&gt;\n\n\nSend message"
+    "text": "Have a question or feedback? Feel free to reach out!\n\n  \n    Your email\n    \n  \n\n  \n    Subject\n    \n  \n\n  \n    Message\n    \n  \n\n  Send message"
   }
 ]
