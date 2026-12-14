@@ -10,7 +10,7 @@ website:
       - text: Home
         href: index.qmd
       - text: Contact
-        href: contact.qmd
+        href: Contact.qmd
       
 format:
   html:
