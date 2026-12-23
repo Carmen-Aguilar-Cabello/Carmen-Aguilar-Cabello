@@ -1,5 +1,20 @@
 {
   "First_time.qmd": {
     "First_time.html": "d8700d87"
+  },
+  "Blog/Power-Analysis/Power I.qmd": {
+    "Power I.html": "6537d2ae"
+  },
+  "Blog/first-time/index.qmd": {
+    "index.html": "e0dbb85a"
+  },
+  "blog.qmd": {
+    "blog.html": "1a2e3410"
+  },
+  "Contact.qmd": {
+    "Contact.html": "5db22afb"
+  },
+  "index.qmd": {
+    "index.html": "739ed2fa"
   }
 }
