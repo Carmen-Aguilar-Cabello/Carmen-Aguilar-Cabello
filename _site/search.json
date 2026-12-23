@@ -4,7 +4,7 @@
     "href": "Blog/Power-Analysis/Power I.html",
     "title": "Why Over-Optimism Can Cost Your Entire Project",
     "section": "",
-    "text": "Notation cheat sheet\n\n\\(\\beta\\) = treatment effect\n\\(\\alpha\\) = significance threshold"
+    "text": "Notation cheat sheet\n\n\\(\\beta\\) = treatment effect\n\\(\\alpha\\) = significance threshold\nNotation note: Throughout this memo, \\(\\beta\\) denotes the true treatment effect (in percentage points), not the Type II error rate. &gt;&gt;&gt;&gt;&gt;&gt;&gt; eaf9ab87b65ffaad88c1c5b0902fc90eca0674fb"
   },
   {
     "objectID": "Blog/Power-Analysis/Power I.html#core-question",
