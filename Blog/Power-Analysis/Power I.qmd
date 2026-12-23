@@ -9,8 +9,8 @@ editor: visual
 ::: {.column-margin .postit}
 **Notation cheat sheet**
 
-- $\beta$ = treatment effect
-- $\alpha$ = significance threshold
+- $\beta$ = Treatment effect.
+- $\alpha$ = Significance threshold.
 :::
 
 ## Core Question
