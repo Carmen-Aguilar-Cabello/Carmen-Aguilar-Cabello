@@ -1,20 +1,51 @@
-[1mdiff --git a/styles.scss b/styles.scss[m
-[1mindex beb6761..57e1ea2 100644[m
-[1m--- a/styles.scss[m
-[1m+++ b/styles.scss[m
-[36m@@ -38,3 +38,15 @@[m [m$font-size-root: 17px;[m
-   background-color: #2C5452;[m
-   border-color: #2C5452;[m
- }[m
-[32m+[m
-[32m+[m[32m.postit {[m
-[32m+[m[32m  background: #fff7b2;[m
-[32m+[m[32m  color: #222;[m
-[32m+[m[32m  padding: 0.75rem 0.9rem;[m
-[32m+[m[32m  border-left: 4px solid #e6c200;[m
-[32m+[m[32m  border-radius: 2px;[m
-[32m+[m[32m  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);[m
-[32m+[m[32m  font-size: 0.9rem;[m
-[32m+[m[32m  transform: rotate(-1deg);[m
-[32m+[m[32m}[m
-[41m+[m
+/*-- scss:defaults --*/
+
+// Sass Variables
+// https://quarto.org/docs/output-formats/html-themes.html#sass-variables
+
+/* Colors */
+$body-bg: #F8F9F8;          // Crisp off-white / alabaster background
+$body-color: #2B3035;       // Soft charcoal text
+$link-color: #3B6E6C;       // Muted teal-slate links
+$navbar-bg: #E3E8E4;        // Pale dusty sage top navbar
+$navbar-fg: #1F2624;        // Deep forest-charcoal navbar text
+
+/* Fonts */
+$font-family-sans-serif: "Source Sans Pro", -apple-system, "system-ui", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+
+.navbar {
+  border-bottom: 1px solid #CFD7D1;
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+  color: #1F2624 !important;
+}
+
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+  color: #3B6E6C !important;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #3B6E6C;
+  border-color: #3B6E6C;
+}
+
+.btn-primary:hover {
+  background-color: #2C5452;
+  border-color: #2C5452;
+}
+
+.postit {
+  background: #fff7b2;
+  color: #222;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid #e6c200;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  font-size: 0.9rem;
+  transform: rotate(-1deg);
+}
