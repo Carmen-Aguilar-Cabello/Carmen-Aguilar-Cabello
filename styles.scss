@@ -38,3 +38,15 @@ $font-size-root: 17px;
   background-color: #2C5452;
   border-color: #2C5452;
 }
+
+.postit {
+  background: #fff7b2;
+  color: #222;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid #e6c200;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  font-size: 0.9rem;
+  transform: rotate(-1deg);
+}
+
