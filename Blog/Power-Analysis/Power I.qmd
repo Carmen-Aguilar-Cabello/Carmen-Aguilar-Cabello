@@ -6,12 +6,7 @@ format: html
 editor: visual
 ---
 
-::: {.column-margin .postit}
-**Notation cheat sheet**
-
-- $\beta$ = Treatment effect
-- $\alpha$ = Significance threshold
-:::
+*Notation note: Throughout this memo,* $\beta$ *denotes the true treatment effect (in percentage points), not the Type II error rate.*
 
 ## Core Question
 
