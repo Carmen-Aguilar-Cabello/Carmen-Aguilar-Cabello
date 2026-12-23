@@ -16,3 +16,6 @@ website:
 format:
   html:
     theme: [cosmo, styles.scss]
+    
+execute:
+  freeze: true
