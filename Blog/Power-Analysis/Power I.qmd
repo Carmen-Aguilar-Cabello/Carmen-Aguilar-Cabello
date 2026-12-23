@@ -6,6 +6,8 @@ format: html
 editor: visual
 ---
 
+*Notation note: Throughout this memo,* $\beta$ denotes the true treatment effect (in percentage points), not the Type II error rate.
+
 ## Core Question
 
 If we lock our study design to hit 80% power at a +10 pp impact in vaccination uptake, how exposed are we if the true effect turns out to be 7 pp or 5 pp?
