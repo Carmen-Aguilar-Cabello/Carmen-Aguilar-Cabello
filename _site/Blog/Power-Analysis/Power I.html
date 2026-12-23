@@ -147,7 +147,7 @@ window.Quarto = {
 <meta property="og:site_name" content="Home">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -187,9 +187,11 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -216,8 +218,14 @@ window.Quarto = {
 </header>
 
 
-<p><em>Notation note: Throughout this memo,</em> <span class="math inline">\(\beta\)</span> denotes the true treatment effect (in percentage points), not the Type II error rate.</p>
-<section id="core-question" class="level2">
+
+<div class="no-row-height column-margin column-container"><div class="postit">
+<p><strong>Notation cheat sheet</strong></p>
+<ul>
+<li><span class="math inline">\(\beta\)</span> = Treatment effect</li>
+<li><span class="math inline">\(\alpha\)</span> = Significance threshold</li>
+</ul>
+</div></div><section id="core-question" class="level2">
 <h2 class="anchored" data-anchor-id="core-question">Core Question</h2>
 <p>If we lock our study design to hit 80% power at a +10 pp impact in vaccination uptake, how exposed are we if the true effect turns out to be 7 pp or 5 pp?</p>
 <div class="memo-note callout callout-style-simple callout-note no-icon">
