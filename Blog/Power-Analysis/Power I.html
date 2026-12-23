@@ -222,11 +222,10 @@ window.Quarto = {
 <div class="no-row-height column-margin column-container"><div class="postit">
 <p><strong>Notation cheat sheet</strong></p>
 <ul>
-<li><span class="math inline">\(\beta\)</span> = treatment effect</li>
-<li><span class="math inline">\(\alpha\)</span> = significance threshold</li>
+<li><span class="math inline">\(\beta\)</span> = Treatment effect.</li>
+<li><span class="math inline">\(\alpha\)</span> = Significance threshold.</li>
 </ul>
-</div></div><p><em>Notation note: Throughout this memo,</em> <span class="math inline">\(\beta\)</span> <em>denotes the true treatment effect (in percentage points), not the Type II error rate.</em> &gt;&gt;&gt;&gt;&gt;&gt;&gt; eaf9ab87b65ffaad88c1c5b0902fc90eca0674fb</p>
-<section id="core-question" class="level2">
+</div></div><section id="core-question" class="level2">
 <h2 class="anchored" data-anchor-id="core-question">Core Question</h2>
 <p>If we lock our study design to hit 80% power at a +10 pp impact in vaccination uptake, how exposed are we if the true effect turns out to be 7 pp or 5 pp?</p>
 <div class="memo-note callout callout-style-simple callout-note no-icon">
@@ -243,16 +242,17 @@ window.Quarto = {
 <section id="framing-beta-before-touching-math" class="level2">
 <h2 class="anchored" data-anchor-id="framing-beta-before-touching-math">Framing <span class="math inline">\(\beta\)</span> Before Touching Math</h2>
 <p>The working question is not <em>“Can we prove the program does something?”</em> It is “<em>What lift</em> <span class="math inline">\(\beta\)</span> would justify a door-to-door intervention instead of spending the money elsewhere?”</p>
-<p>The <strong>Minimum Detectable Effect (MDE)</strong> will tell us whether our design can actually reach it. Formally, at a given <span class="math inline">\(\alpha\)</span> and power level (say, 80%), the MDE is the smallest true percentage-point lift your study can reliably detect. In practice, it is a feasibility check:</p>
+<p>The <strong>Minimum Detectable Effect (MDE)</strong> will tell us whether our design can actually reach it. Formally, at a given <span class="math inline">\(\alpha\)</span> and power level (say, 80%), the MDE is the smallest true effect your study can reliably detect. In practice, it is a feasibility check:</p>
 <ul>
 <li><strong>Operational bar</strong> <span class="math inline">\(\le\)</span> <strong>MDE</strong>: Under-powered for the decision. The study can only reliably detect huge wins. A real, operationally meaningful lift can still look like a loss.</li>
 <li><strong>Operational bar</strong> <span class="math inline">\(&gt;\)</span> <strong>MDE:</strong> Well-Powered for the decision. The design can catch the smallest effect operations cares about.</li>
 </ul>
-<p>Therefore, quoting a small MDE can invite pushback on cost or lower the bar for what reviewers treat as “worth funding,” while sizing up to fit a fixed budget buys approval at the cost of blind spots.</p>
-<p>A mismatch between the expected and true effect hurts twice. A design sized for a big jump can miss a smaller win, and decreasing the effect increases the cost per life saved.</p>
+<p>Therefore, quoting a small MDE can invite pushback on cost or tempt reviewers to treat the MDE as a funding target rather than a measurement floor, while targeting a larger MDE to fit a fixed budget buys approval at the cost of blind spots.</p>
+<p>Getting the effect size wrong hurts twice: a study sized for a large jump can miss a smaller real win, and a smaller actual lift drives up the cost per life saved.</p>
 </section>
 <section id="seeing-the-exposure" class="level2">
 <h2 class="anchored" data-anchor-id="seeing-the-exposure">Seeing the Exposure</h2>
+<p>The simulation below turns those trade-offs into a live curve: designing for a large effect buys power, yet leaves the trial blind to smaller lifts. A real and potentially fundable gain can still go undetected.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show plot code</summary>
