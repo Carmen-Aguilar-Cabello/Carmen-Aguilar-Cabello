@@ -1,0 +1,19 @@
+---
+title: "Same Sample Size, Half the Power: CLUSTERING"
+subtitle: "How clustering and Intra cluster Correlation shape Power calculations."
+description: " Why 1,000 people across villages can carry less information than 1,000 individuals, and how ICC and cluster size change study power "
+format: html
+editor: visual
+---
+
+## Core Question
+
+## Key Concept
+
+## The Tax: Design Effect & Effective Sample Size
+
+## The Simulation
+
+## More People vs More Clusters
+
+## Closing & Limitations
