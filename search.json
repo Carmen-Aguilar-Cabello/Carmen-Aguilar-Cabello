@@ -4,42 +4,14 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Why Over-Optimism Can Cost Your Entire Project\n\n\nAn ex-ante design memo on framing treatment effects before collecting data.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSame Sample Size, Half the Power: CLUSTERING\n\n\nWhy 1,000 people across villages can carry less information than 1,000 individuals, and how ICC and cluster size change study power\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nblog post title\n\n\nblog post description (appears underneath the title in smaller text) which is included on the listing page\n\n\n\nCarmen Aguilar Cabello\n\n\nDec 14, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Why Over-Optimism Can Cost Your Entire Project\n\n\n\nPower Analysis\n\n\n\nAn ex-ante design memo on framing treatment effects before collecting data.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSame Sample Size, Half the Power: CLUSTERING\n\n\n\nPower Analysis\n\n\n\nWhy 1,000 people across villages can carry less information than 1,000 individuals, and how ICC and cluster size change study power\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nblog post title\n\n\nblog post description (appears underneath the title in smaller text) which is included on the listing page\n\n\n\nCarmen Aguilar Cabello\n\n\nDec 14, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "Blog/Power-Analysis/Power II.html#key-concept",
-    "href": "Blog/Power-Analysis/Power II.html#key-concept",
-    "title": "Same Sample Size, Half the Power: CLUSTERING",
-    "section": "Key Concept",
-    "text": "Key Concept"
-  },
-  {
-    "objectID": "Blog/Power-Analysis/Power II.html#the-tax-design-effect-effective-sample-size",
-    "href": "Blog/Power-Analysis/Power II.html#the-tax-design-effect-effective-sample-size",
-    "title": "Same Sample Size, Half the Power: CLUSTERING",
-    "section": "The Tax: Design Effect & Effective Sample Size",
-    "text": "The Tax: Design Effect & Effective Sample Size"
-  },
-  {
-    "objectID": "Blog/Power-Analysis/Power II.html#the-simulation",
-    "href": "Blog/Power-Analysis/Power II.html#the-simulation",
-    "title": "Same Sample Size, Half the Power: CLUSTERING",
-    "section": "The Simulation",
-    "text": "The Simulation"
-  },
-  {
-    "objectID": "Blog/Power-Analysis/Power II.html#more-people-vs-more-clusters",
-    "href": "Blog/Power-Analysis/Power II.html#more-people-vs-more-clusters",
-    "title": "Same Sample Size, Half the Power: CLUSTERING",
-    "section": "More People vs More Clusters",
-    "text": "More People vs More Clusters"
-  },
-  {
-    "objectID": "Blog/Power-Analysis/Power II.html#closing-limitations",
-    "href": "Blog/Power-Analysis/Power II.html#closing-limitations",
-    "title": "Same Sample Size, Half the Power: CLUSTERING",
-    "section": "Closing & Limitations",
-    "text": "Closing & Limitations"
+    "objectID": "Blog/first-time/index.html",
+    "href": "Blog/first-time/index.html",
+    "title": "blog post title",
+    "section": "",
+    "text": "Here is where I will start writing my actual blog post content…"
   },
   {
     "objectID": "Blog/Power-Analysis/Power I.html",
@@ -91,17 +63,45 @@
     "text": "What’s Next\nIn the next posts, I want to move from intuition to practice, looking at how uneven take-up, clustering, and baseline data change the power curve, and how to read results once the data comes in."
   },
   {
-    "objectID": "Blog/first-time/index.html",
-    "href": "Blog/first-time/index.html",
-    "title": "blog post title",
-    "section": "",
-    "text": "Here is where I will start writing my actual blog post content…"
-  },
-  {
     "objectID": "Contact.html",
     "href": "Contact.html",
     "title": "Contact",
     "section": "",
     "text": "Have a question or feedback? Feel free to reach out!\n\n  \n    Your email\n    \n  \n\n  \n    Subject\n    \n  \n\n  \n    Message\n    \n  \n\n  Send message"
+  },
+  {
+    "objectID": "Blog/Power-Analysis/Power II.html#key-concept",
+    "href": "Blog/Power-Analysis/Power II.html#key-concept",
+    "title": "Same Sample Size, Half the Power: CLUSTERING",
+    "section": "Key Concept",
+    "text": "Key Concept"
+  },
+  {
+    "objectID": "Blog/Power-Analysis/Power II.html#the-tax-design-effect-effective-sample-size",
+    "href": "Blog/Power-Analysis/Power II.html#the-tax-design-effect-effective-sample-size",
+    "title": "Same Sample Size, Half the Power: CLUSTERING",
+    "section": "The Tax: Design Effect & Effective Sample Size",
+    "text": "The Tax: Design Effect & Effective Sample Size"
+  },
+  {
+    "objectID": "Blog/Power-Analysis/Power II.html#the-simulation",
+    "href": "Blog/Power-Analysis/Power II.html#the-simulation",
+    "title": "Same Sample Size, Half the Power: CLUSTERING",
+    "section": "The Simulation",
+    "text": "The Simulation"
+  },
+  {
+    "objectID": "Blog/Power-Analysis/Power II.html#more-people-vs-more-clusters",
+    "href": "Blog/Power-Analysis/Power II.html#more-people-vs-more-clusters",
+    "title": "Same Sample Size, Half the Power: CLUSTERING",
+    "section": "More People vs More Clusters",
+    "text": "More People vs More Clusters"
+  },
+  {
+    "objectID": "Blog/Power-Analysis/Power II.html#closing-limitations",
+    "href": "Blog/Power-Analysis/Power II.html#closing-limitations",
+    "title": "Same Sample Size, Half the Power: CLUSTERING",
+    "section": "Closing & Limitations",
+    "text": "Closing & Limitations"
   }
 ]
