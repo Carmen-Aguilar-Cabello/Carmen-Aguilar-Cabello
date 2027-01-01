@@ -4,6 +4,7 @@ subtitle: "How clustering and Intra cluster Correlation shape Power calculations
 description: " Why 1,000 people across villages can carry less information than 1,000 individuals, and how ICC and cluster size change study power "
 format: html
 editor: visual
+categories: [Power Analysis]
 ---
 
 ## Core Question

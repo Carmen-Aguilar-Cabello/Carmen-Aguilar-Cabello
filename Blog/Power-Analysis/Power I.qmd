@@ -4,6 +4,7 @@ subtitle: "How sizing a fixed-budget trial for a big impact leaves you exposed t
 description: "An ex-ante design memo on framing treatment effects before collecting data. "
 format: html
 editor: visual
+categories: [Power Analysis]
 ---
 
 ::: {.column-margin .postit}
