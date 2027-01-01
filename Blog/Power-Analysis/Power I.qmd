@@ -15,24 +15,24 @@ editor: visual
 
 ## Core Question
 
-If we lock our study design to hit 80% power at a +10 pp impact in vaccination uptake, how exposed are we if the true effect turns out to be 7 pp or 5 pp?
+Imagine we are testing a new project to raise vaccination rates. Before the study begins, we have to decide how many people to include based on how big we think the jump will be. If we size the study to catch a +10 percentage point increase, what happens if the real increase turns out to be only +7 or +5?
 
 ::: {.callout-note .memo-note appearance="minimal"}
-Before data arrives, Power asks how often a study will flag a real $\beta$ as statistically significant (below $\alpha$ ). After data arrives, the $P$-value measures how surprising your observed effect is under $\beta = 0$.
+Before data arrives, Power asks how often a study will flag a real $\beta$ as statistically significant (below $\alpha$). After data arrives, the $P$-value measures how surprising your observed effect is under $\beta = 0$.
 :::
 
 ## Framing $\beta$ Before Touching Math
 
-The working question is not *"Can we prove the program does something?"* It is "*What lift* $\beta$ would justify a door-to-door intervention instead of spending the money elsewhere?"
+Don’t ask "Does it work?" Ask **"Does it work well enough to be worth the money?**
 
-The **Minimum Detectable Effect (MDE)** will tell us whether our design can actually reach it. Formally, at a given $\alpha$ and power level (say, 80%), the MDE is the smallest true effect your study can reliably detect. In practice, it is a feasibility check:
+Once you have that bar in mind, the **Minimum Detectable Effect (MDE)** is how you check if your study is up to that job. At a given $\alpha$ and power level (say, 80%), it's just the smallest real lift you can reliably catch, **a basic reality check**
 
-- **Operational bar** $\le$ **MDE**: Under-powered for the decision. The study can only reliably detect huge wins. A real, operationally meaningful lift can still look like a loss.
+- **Operational bar** $<$ **MDE**: Under-powered for the decision. The study can only reliably detect huge wins. A real, operationally meaningful lift can still look like a miss.
 - **Operational bar** $>$ **MDE:** Well-Powered for the decision. The design can catch the smallest effect operations cares about.
 
 Therefore, quoting a small MDE can invite pushback on cost or tempt reviewers to treat the MDE as a funding target rather than a measurement floor, while targeting a larger MDE to fit a fixed budget buys approval at the cost of blind spots.
 
-Getting the effect size wrong hurts twice: a study sized for a large jump can miss a smaller real win, and a smaller actual lift drives up the cost per life saved.
+Getting the effect size wrong hurts twice: a study sized for a large jump can miss a smaller real win, and a smaller effect drives up the cost per life saved.
 
 ## Seeing the Exposure
 
@@ -49,18 +49,20 @@ The simulation below turns those trade-offs into a live curve: designing for a l
 library(tidyverse)
 
 # 1. Lock design precision to 80% power at +10 pp (two-sided alpha = 0.05)
-alpha <- 0.05
-target_power <- 0.80
-mde_target_pp <- 10
+alpha <- 0.05 #5% chance of calling a zero effect significant.
+target_power <- 0.80 #Desired true-positive rate.
+mde_target_pp <- 10 #Minimum Detectable Effect we size the study to catch (+10 pp).
 
+#Critical z-scores for the two-sided test cutoff and target power.
 z_alpha <- qnorm(1 - alpha / 2)
 z_beta <- qnorm(target_power)
+
 se_fixed_pp <- mde_target_pp / (z_alpha + z_beta)
 cutoff_pp <- z_alpha * se_fixed_pp
 
 # 2. Simulate 5,000 fixed-precision trials per scenario
 set.seed(123)
-n_sims <- 5000
+n_sims <- 5000 #number of trials
 true_lifts_pp <- c(5, 7, 10)
 
 sim_results <- map_dfr(true_lifts_pp, function(beta_pp) {
@@ -156,8 +158,18 @@ ggplot(plot_data, aes(x = estimate_pp, fill = zone)) +
   )
 ```
 
-## So What Do We Actually Do?
+## Closing thoughts
+
+Sizing a study is never just a math exercise. When we pick a large target effect to fit a budget, we aren't only saving money, we are quietly deciding which smaller wins we are willing to miss. Seeing that trade-off clearly, before data arrives, makes it much easier to read an inconclusive result for what it actually is: **a limit of the design, not proof that the program failed**.
 
 ## Limitations
 
+This post keeps things simple on purpose, so a few real-world details are left out:
+
+- **Simplified exposure:** The setup treats the effect size as a clean shift rather than modeling every wrinkle of real delivery, such as dropouts or spillovers between groups.
+- **No clustering:** In practice, people are often reached in groups like clinics, schools, or villages, which usually makes a study less sharp and raises the MDE.
+- **No dollar math:** I mention the budget tension around MDE, but I don't plug in actual costs for outreach, follow-up, or delivery (or translate uptake into broader health outcomes).
+
 ## What's Next
+
+In the next posts, I want to move from intuition to practice, looking at how uneven take-up, clustering, and baseline data change the power curve, and how to read results once the data comes in.
